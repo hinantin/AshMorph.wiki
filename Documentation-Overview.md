@@ -1,0 +1,5 @@
+AshaninkaMorph is a basic morphological analyzer, it is a system that processes a input word token written in Ashaninka and returns the set of all its possible morphological analyses.
+
+AshaninkaMorph uses finite state technology due to the rich morphology that the Ashaninka language possesses.
+
+Read through the guides to get started.
