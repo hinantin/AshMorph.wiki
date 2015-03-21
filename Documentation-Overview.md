@@ -7,8 +7,8 @@ Read through the guides to get started.
 ### Instructional Videos
 Watch our instructional videos to see AshaninkaMorph in action:
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=ynVec64KpQE
-" target="_blank"><img src="http://img.youtube.com/vi/ynVec64KpQE/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=Yq2jVRc5GoQ
+" target="_blank"><img src="http://img.youtube.com/vi/Yq2jVRc5GoQ/0.jpg" 
 alt="IMAGE ALT TEXT HERE" border="10" /></a>
 
 
