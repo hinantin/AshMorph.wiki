@@ -5,4 +5,8 @@ AshaninkaMorph uses finite state technology due to the rich morphology that Asha
 Read through the guides to get started.
 
 ### Instructional Videos
+Watch our instructional videos to see AshaninkaMorph in action:
+
+
+
 
