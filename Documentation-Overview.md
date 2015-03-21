@@ -3,3 +3,5 @@ AshaninkaMorph is a basic morphological analyzer, a system that processes a inpu
 AshaninkaMorph uses finite state technology due to the rich morphology that the Ashaninka language possesses.
 
 Read through the guides to get started.
+
+### Instructional Videos
