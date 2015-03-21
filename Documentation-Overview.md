@@ -9,7 +9,7 @@ Watch our instructional videos to see AshaninkaMorph in action:
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=ynVec64KpQE
 " target="_blank"><img src="http://img.youtube.com/vi/ynVec64KpQE/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+alt="IMAGE ALT TEXT HERE" border="10" /></a>
 
 
 
