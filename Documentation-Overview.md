@@ -12,5 +12,11 @@ Watch our instructional videos to see AshaninkaMorph in action:
 alt="IMAGE ALT TEXT HERE" border="10" /></a>
 
 
+<table>
+    <tr>
+        <td>Foo</td>
+    </tr>
+</table>
+
 
 
